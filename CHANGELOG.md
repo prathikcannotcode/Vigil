@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased
+
+### Guardrails
+- `write-guard` blocks a path whose name ends in a dot or space, or holds a colon. Windows drops the first two and reads `name:stream` as the file itself, so a new `report.json.` skipped its schema. nodal has had this since 0.1.3.
+- `layout.json` narrows `.github/**` to the issue and pull request templates, so an agent cannot rewrite the CI workflow that runs the validator and the tests. The `aranya/**` rule is gone: Aranya is its own repository now.
+
+### Scripts
+- `run-headless` works with a Windows `--target` that ends in a backslash, such as `C:\code\app\`. The backslash escaped the closing quote, so Claude got the path and the prompt as one broken argument. `--dry-run` now prints the command.
+- `export-sarif` names a missing `--input` file instead of crashing with a stack trace.
+
+### Examples
+- The tamarind-lend run 1 summary no longer links a `data-map.json` that was never committed.
+
 ## 0.4.0 (11 November 2026)
 
 ### Guardrails

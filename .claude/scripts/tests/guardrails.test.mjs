@@ -69,9 +69,19 @@ test('layout matches data paths and rejects strays', () => {
   assert.equal(matchRule(layout, 'src/app.js'), undefined);
 });
 
+test('Windows path tricks cannot dodge a schema rule', () => {
+  const dir = workspace();
+  const guard = file_path => run('write-guard.mjs', { cwd: dir, input: { tool_name: 'Write', tool_input: { file_path, content: 'x' } } }).status;
+  assert.equal(guard('assessments/a1/notes.md'), 0);
+  for (const p of ['assessments/a1/report.json.', 'assessments/a1/report.json ', 'assessments/a1/report.json::$DATA', 'assessments/a1/report.json:x', 'assessments/a1./notes.md']) {
+    assert.equal(guard(p), 2, p);
+  }
+  rmSync(dir, { recursive: true });
+});
+
 test('agents cannot write the guards that bind them', () => {
   const layout = loadLayout(repo);
-  for (const p of ['.claude/scripts/write-guard.mjs', '.claude/schemas/layout.json', '.claude/schemas/finding.schema.json', '.claude/settings.json', '.claude/settings.local.json', 'package.json', 'package-lock.json']) { // package.json: `npm test` is pre-approved, so its scripts are a guard too
+  for (const p of ['.claude/scripts/write-guard.mjs', '.claude/schemas/layout.json', '.claude/schemas/finding.schema.json', '.claude/settings.json', '.claude/settings.local.json', 'package.json', 'package-lock.json', '.github/workflows/ci.yml', 'aranya/README.md']) { // package.json: `npm test` is pre-approved, so its scripts are a guard too
     assert.equal(matchRule(layout, p), undefined, p);
   }
   assert.ok(matchRule(layout, '.claude/skills/audit/SKILL.md'));
@@ -324,6 +334,12 @@ test('OCSF maps a remediated finding to Resolved', () => {
   rmSync(dir, { recursive: true });
 });
 
+test('SARIF export names a missing input instead of crashing', () => {
+  const r = run('export-sarif.mjs', { args: ['--input', join(tmpdir(), 'vigil-missing', 'report.json'), '--output', join(tmpdir(), 'vigil-missing.sarif')] });
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /No report at/);
+});
+
 test('exporters refuse a company with no report', () => {
   for (const script of ['export-sarif.mjs', 'export-oscal.mjs', 'export-ocsf.mjs']) {
     const r = run(script, { args: ['--company', 'nobody', '--output', join(tmpdir(), 'vigil-nobody.out')] });
@@ -349,6 +365,10 @@ test('run-headless can point at a codebase', () => {
   assert.equal(run('run-headless.mjs', { args: [...args, '--target', `${dir}"; rm -rf ~`] }).status, 1);
   assert.equal(run('run-headless.mjs', { args: [...args, '--target', join(dir, 'missing')] }).status, 1);
   assert.equal(run('run-headless.mjs', { args: [...args, '--target', dir, '--harness', 'opencode'] }).status, 1);
+  if (process.platform === 'win32') { // only Windows reads C:\\dir\\ as an existing folder
+    const slash = run('run-headless.mjs', { args: [...args, '--target', `${dir}\\`] });
+    assert.ok(slash.stdout.includes(`--add-dir "${dir}\\\\"`), slash.stdout);
+  }
   rmSync(dir, { recursive: true });
 });
 

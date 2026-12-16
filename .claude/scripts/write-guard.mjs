@@ -90,6 +90,8 @@ function guard(event) {
   const abs = realPath(resolve(start, filePath));
   const rel = relative(root, abs).replace(/\\/g, '/');
   if (rel === '..' || rel.startsWith('../') || isAbsolute(rel)) block(`path outside workspace: ${filePath}`);
+  // Windows drops a trailing dot or space and reads name:stream as the file itself, so either would dodge a schema rule.
+  if (rel.split('/').some(s => /[. ]$/.test(s) || s.includes(':'))) block(`path ends a name in a dot or space, or has a colon: ${filePath}`);
 
   const rule = matchRule(loadLayout(root), rel);
   if (!rule) block(`path not in workspace layout: ${rel}. Agents may not write here; a maintainer can change the layout by hand.`);

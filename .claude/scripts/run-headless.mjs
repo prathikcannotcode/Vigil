@@ -78,12 +78,20 @@ if (!WORKFLOWS[workflow]) die(`Unknown workflow: ${workflow}\nAvailable: ${Objec
 
 const prompt = WORKFLOWS[workflow](company, framework) + (target ? ` The codebase to read is at ${target}; record file paths relative to its root.` : '');
 
+// acceptEdits lets the run write its reports; the write-guard hook still limits where.
+// A trailing backslash, as in C:\code\app\, would escape the closing quote; doubled, both cmd.exe and sh read one.
+const quotedTarget = target?.replace(/\\+$/, s => s + s);
+const cmd = harness === 'opencode'
+  ? `opencode run "${prompt}"${model ? ` --model ${model}` : ''}`
+  : `claude --print --output-format json --permission-mode acceptEdits${target ? ` --add-dir "${quotedTarget}"` : ''} "${prompt}"`;
+
 if (dryRun) {
   console.log('Prompt that would be sent:');
   console.log('---');
   console.log(prompt);
   console.log('---');
   console.log(`Harness: ${harness}`);
+  console.log(`Command: ${cmd}`);
   if (target) console.log(`Target: ${target}`);
   if (model) console.log(`Model: ${model}`);
   process.exit(0);
@@ -93,11 +101,6 @@ mkdirSync(outputDir, { recursive: true });
 
 const startedAt = new Date();
 const sessionFile = join(outputDir, `${workflow}_${company}_${startedAt.toISOString().replace(/[:.]/g, '-')}.json`);
-
-// acceptEdits lets the run write its reports; the write-guard hook still limits where.
-const cmd = harness === 'opencode'
-  ? `opencode run "${prompt}"${model ? ` --model ${model}` : ''}`
-  : `claude --print --output-format json --permission-mode acceptEdits${target ? ` --add-dir "${target}"` : ''} "${prompt}"`;
 
 const saveSession = (output, error) => writeFileSync(sessionFile, JSON.stringify({
   workflow,
