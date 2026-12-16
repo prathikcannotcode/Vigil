@@ -57,7 +57,7 @@ Tamarind has no establishment, staff or customers outside India, and all 350,000
 | F-0022 | Low | s.13(3) | Grievance escalation note omits the Board | `config/support.yaml:5` |
 | F-0023 | Low | s.8(5), Rule 6(1)(a) | Fixture with identifier-shaped values, synthetic claim not verified | `tests/fixtures/borrowers.json:2` |
 
-Detail and recommendations: [`report.json`](report.json). Data flows DF-01 to DF-20: [`data-map.json`](data-map.json).
+Detail and recommendations: [`report.json`](report.json).
 
 ## Sector obligations
 
