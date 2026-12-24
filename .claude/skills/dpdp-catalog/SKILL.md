@@ -22,16 +22,16 @@ Last verified: 2 November 2026. Before relying on a date, check the Gazette of I
 | Instrument | Issuer | Status |
 |---|---|---|
 | Digital Personal Data Protection Act, 2023 (No. 22 of 2023) | Parliament | Assented 11 Aug 2023; commenced in phases from 13 Nov 2025 |
-| Digital Personal Data Protection Rules, 2025 (G.S.R. 846(E)) | MeitY | Notified 13 Nov 2025 (published 14 Nov 2025); phased |
+| Digital Personal Data Protection Rules, 2025 (G.S.R. 846(E)) | MeitY | Notified 13 Nov 2025 (Gazette dated 13 Nov 2025); phased |
 | DPDP (Removal of Difficulties) Order, 2026 (S.O. 5458(E)) | MeitY, under s.43 | Issued 5 Oct 2026. Word-level corrections to s.9(1) (guardian consent) and s.10(2)(c)(ii) ("audit" becomes "data audit"). No new obligations. |
 
 ### Commencement (Rule 1 and the Act's commencement notification)
 
 | Date | What applies |
 |---|---|
-| 13 Nov 2025 | Definitions; Data Protection Board provisions (Act ss.18-26, 35, 38-43; Rules 1, 2, 17-21) |
+| 13 Nov 2025 | Definitions; Data Protection Board provisions; the TRAI Act and RTI Act amendments (Act ss.1(2), 2, 18-26, 35, 38-43, 44(1), 44(3); Rules 1, 2, 17-21) |
 | 13 Nov 2026 | Consent Manager registration and obligations (s.6(9), s.27(1)(d); Rule 4) |
-| 13 May 2027 | Everything else: notice, consent, legitimate uses, Data Fiduciary duties, breach intimation, children, SDF obligations, rights, cross-border, penalties (Rules 3, 5-16, 22, 23) |
+| 13 May 2027 | Everything else: notice, consent, legitimate uses, Data Fiduciary duties, breach intimation, children, SDF obligations, rights, cross-border, penalties, omission of IT Act s.43A (s.44(2)) (Rules 3, 5-16, 22, 23) |
 
 Pending: in January 2026 MeitY consulted on compressing the 18-month phase to 12 months (and earlier SDF obligations). Not gazetted as of the last check. Treat 13 May 2027 as operative until an amendment is notified.
 
@@ -61,7 +61,7 @@ Pending: in January 2026 MeitY consulted on compressing the 18-month phase to 12
 | 32 | Voluntary undertakings |
 | 33 | Penalties (amounts in the Schedule) |
 | 36 | Power to call for information |
-| 44 | Amendments: omits IT Act s.43A; amends RTI Act s.8(1)(j) |
+| 44 | Amendments: TRAI Act s.14 (s.44(1)) and RTI Act s.8(1)(j) (s.44(3)), both in force from 13 Nov 2025; omits IT Act s.43A (s.44(2)) from 13 May 2027 |
 
 ### DPDP Rules 2025
 
@@ -72,7 +72,7 @@ Pending: in January 2026 MeitY consulted on compressing the 18-month phase to 12
 | 5 | Processing by the State for subsidies, benefits and services (Second Schedule) | 13 May 2027 |
 | 6 | Reasonable security safeguards: encryption, masking or tokenisation, access control, logging and monitoring, backups, processor contracts | 13 May 2027 |
 | 7 | Breach intimation: each affected Data Principal without delay; the Board without delay, then a detailed report within 72 hours | 13 May 2027 |
-| 8 | Erasure when the purpose is no longer served (Third Schedule: 3 years of inactivity for large e-commerce, gaming and social media platforms), 48-hour prior notice, minimum one-year retention of logs (Rule 8(3)) | 13 May 2027 |
+| 8 | Erasure when the purpose is no longer served (Third Schedule: 3 years of inactivity for large e-commerce, gaming and social media platforms), 48-hour prior notice, minimum one-year retention, from the date of processing, of the personal data, associated traffic data and other processing logs for the Seventh Schedule purposes (Rule 8(3)) | 13 May 2027 |
 | 9 | Publish business contact information of the DPO or the person answering questions | 13 May 2027 |
 | 10 | Verifiable consent for children's data | 13 May 2027 |
 | 11 | Verifiable consent from the lawful guardian of a person with disability | 13 May 2027 |
