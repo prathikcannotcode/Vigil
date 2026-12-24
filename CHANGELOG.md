@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Accuracy
+- `/dpdp-catalog` lists s.1(2), s.44(1) and s.44(3) as in force from 13 November 2025 (G.S.R. 843(E)). It put the RTI Act s.8(1)(j) amendment under May 2027 before. Only s.44(2) waits until then.
+- Rule 8(3) covers personal data, associated traffic data and other processing logs. The catalog said logs only, and the erasure steps in `/dpdp-rights` and `/dpdp-consent` did not mention it.
+- `/dpdp-breach` no longer says Rule 8(3) already applies. It starts on 13 May 2027.
+- The Rules' gazette date is 13 November 2025, not 14 November.
+
 ## 0.4.0 (11 November 2026)
 
 ### Guardrails

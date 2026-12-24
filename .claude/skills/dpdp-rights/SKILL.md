@@ -59,7 +59,7 @@ Format: clear, readable, commonly used electronic format.
 - The specified purpose is no longer being served (s.8(7), Rule 8)
 - The Data Principal requests it (s.12(3))
 
-Exception: retention necessary for compliance with law (s.8(7)). Tell every processor and Data Fiduciary that received the data to correct or erase their copies.
+Exception: retention necessary for compliance with law (s.8(7)). From 13 May 2027, Rule 8(3) requires the personal data, associated traffic data and processing logs to be kept for at least one year from the date of processing, for the Seventh Schedule purposes: check it before deleting. Tell every processor and Data Fiduciary that received the data to correct or erase their copies.
 
 ### 4. Grievance redressal (s.13)
 

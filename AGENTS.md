@@ -30,7 +30,7 @@ Never store actual personal data in this repository. Findings reference file pat
 
 ## Frameworks
 
-- **DPDP**: Digital Personal Data Protection Act, 2023 and Rules, 2025 (India). Phased: Board provisions from 13 Nov 2025, Consent Managers from 13 Nov 2026, everything else from 13 May 2027.
+- **DPDP**: Digital Personal Data Protection Act, 2023 and Rules, 2025 (India). Phased: Board provisions and the RTI Act amendment (s.44(3)) from 13 Nov 2025, Consent Managers from 13 Nov 2026, the remaining obligations from 13 May 2027.
 - **GDPR**: General Data Protection Regulation 2016/679 (EU) and UK GDPR as amended by DUAA 2025
 
 When a finding applies to both frameworks, note both clause references.

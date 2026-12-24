@@ -46,7 +46,7 @@ Output: a `detected` and an `assessed` line appended to `company-profile/{id}/br
 
 1. Isolate affected systems
 2. Revoke compromised credentials
-3. Preserve evidence: logs, access records (Rule 8(3) already requires one year of logs)
+3. Preserve evidence: logs, access records (CERT-In requires 180 days of ICT logs today; Rules 6(1)(e) and 8(3) require one year from 13 May 2027)
 4. Engage forensics if needed
 
 Never destroy evidence. Never hold back intimation to "investigate further": the initial Board intimation goes without delay, and the detail follows in the 72-hour report.

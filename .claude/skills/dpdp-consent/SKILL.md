@@ -66,7 +66,7 @@ Save records to `company-profile/{id}/consent-records/` and validate against `.c
 When a Data Principal withdraws consent:
 1. Record the withdrawal timestamp
 2. Stop processing for that purpose within a reasonable time, and make processors stop too (s.6(6))
-3. Erase data held only on that consent unless law requires retention (s.8(7))
+3. Erase data held only on that consent unless law requires retention (s.8(7)). From 13 May 2027, Rule 8(3) requires the personal data, associated traffic data and processing logs to be kept for at least one year from the date of processing, for the Seventh Schedule purposes: check it before deleting.
 4. Confirm the withdrawal to the Data Principal
 
 Withdrawal must be as easy as giving consent (s.6(4)). One click to give means one click to withdraw. Withdrawal does not make earlier processing unlawful (s.6(5)).

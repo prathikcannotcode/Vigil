@@ -31,7 +31,7 @@
 
 <img src="docs/assets/dpdp-clock.png" alt="DPDP timeline: Act assented 11 Aug 2023; Rules notified and Data Protection Board provisions in force 13 Nov 2025; Consent Managers register 13 Nov 2026; everything else, with penalties up to ₹250 crore, from 13 May 2027. MeitY has consulted on an earlier date; not notified as of 2 Nov 2026." width="100%">
 
-India's Digital Personal Data Protection Rules switch on in stages. The Data Protection Board has existed on paper since November 2025. Consent Managers can register from 13 November 2026. On **13 May 2027** everything else lands at once: notices, consent, security safeguards, 72-hour breach reports, Data Principal rights, and penalties of up to ₹250 crore for a single failed safeguard. MeitY has already consulted on pulling that date forward.
+India's Digital Personal Data Protection Rules switch on in stages. The Data Protection Board has existed on paper since November 2025. Consent Managers can register from 13 November 2026. On **13 May 2027** the remaining obligations land at once: notices, consent, security safeguards, 72-hour breach reports, Data Principal rights, and penalties of up to ₹250 crore for a single failed safeguard. MeitY has already consulted on pulling that date forward.
 
 A compliance checklist starts from the law and works down to the systems. Vigil starts from the other end: the code. It finds the Aadhaar column stored in plaintext, the marketing checkbox bundled into the terms, and the incident runbook with no 72-hour step. Each one comes back as a finding with a clause, a severity, a file and line, and a fix.
 
